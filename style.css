@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    background-color: tomato;
+    padding: 20px;
+}
+
+h3 {
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 3px 11px black;
+}
+
+/* Form */
+#frm {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+
+.form-group {
+    width: 100%;
+    max-width: 500px;
+    background-color: rgba(255, 255, 255, 0.084);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+label {
+    min-width: 60px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 500;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    font-size: 15px;
+}
+
+input[type="text"]:focus {
+    outline: 3px solid rgb(29, 36, 235);
+    transition: all 0.3s ease-in;
+}
+
+/* Buttons */
+.btn {
+    width: 100px;
+    height: 40px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: darkblue;
+}
+
+.btn-edit {
+    background-color: blue;
+}
+
+.btn-delete {
+    background-color: red;
+}
+
+table button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;  
+    height: 28px;
+    border: none;
+    background-color: tomato;
+    cursor: pointer;
+    margin: 0 auto;
+    border-radius: 5px;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+table button:hover {
+    background-color: darkred;
+}
+
+/* Table */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+tr th, tr td {
+    border: 1.5px solid gray;
+    font-weight: 400;
+    text-align: center;
+    padding: 10px;
+}
+
+th {
+    background-color: rgb(31, 18, 9);
+    color: white;
+}
+
+td {
+    background-color: white;
+}
+.box {
+    padding: 20px;
+    margin: 10px 0;
+    color: white;
+    text-align: center;
+}
+.btn-edit ion-icon , .btn-delete ion-icon{
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    #frm {
+        padding: 15px;
+    }
+
+    .form-group {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    input[type="text"] {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 200px;
+        font-size: 13px;
+        height: 35px;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 13px;
+    }
+}
